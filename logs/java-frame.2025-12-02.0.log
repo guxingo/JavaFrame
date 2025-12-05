@@ -1,0 +1,553 @@
+2025-12-02 10:30:22.276 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 32464 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:30:22.278 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:30:22.279 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:30:23.534 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:30:23.538 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:30:23.989 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:30:24.001 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:30:24.003 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:30:24.003 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:30:24.064 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:30:24.065 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1729 ms
+2025-12-02 10:30:24.403 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:30:24.852 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@1af1347d
+2025-12-02 10:30:25.187 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:30:25.243 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:30:25.260 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:30:25.276 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.855 seconds (process running for 4.733)
+2025-12-02 10:30:25.560 [RMI TCP Connection(2)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:30:25.560 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:30:25.563 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-12-02 10:30:25.565 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:30:25.980 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@c796376
+2025-12-02 10:30:25.983 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:30:40.560 [http-nio-9100-exec-1] ERROR com.guxing.exception.GlobalExceptionHandler - 系统异常: No static resource account/getaccount.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/getaccount.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2025-12-02 10:30:54.451 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:30:54.632 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:30:54.636 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:30:54.642 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:31:02.062 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 37332 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:31:02.065 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:31:02.066 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:31:03.138 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:31:03.142 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:31:03.533 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:31:03.545 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:31:03.547 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:31:03.547 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:31:03.608 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:31:03.608 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1495 ms
+2025-12-02 10:31:03.888 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:31:04.281 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@2237bada
+2025-12-02 10:31:04.591 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:31:04.642 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:31:04.668 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:31:04.684 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.335 seconds (process running for 4.186)
+2025-12-02 10:31:05.013 [RMI TCP Connection(2)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:31:05.014 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:31:05.017 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-12-02 10:31:05.078 [RMI TCP Connection(4)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:31:05.346 [RMI TCP Connection(4)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@3829a5e0
+2025-12-02 10:31:05.350 [RMI TCP Connection(4)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:31:07.129 [http-nio-9100-exec-1] ERROR com.guxing.exception.GlobalExceptionHandler - 系统异常: No static resource account/getaccount.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/getaccount.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2025-12-02 10:31:38.383 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:31:38.605 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:31:38.609 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:31:38.614 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:36:59.439 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 6536 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:36:59.441 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:36:59.442 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:37:00.449 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:37:00.453 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:37:00.882 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:37:00.893 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:37:00.895 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:37:00.895 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:37:00.952 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:37:00.952 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1470 ms
+2025-12-02 10:37:01.486 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:37:01.914 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@2237bada
+2025-12-02 10:37:02.226 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:37:02.289 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:37:02.311 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:37:02.327 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.633 seconds (process running for 4.494)
+2025-12-02 10:37:02.691 [RMI TCP Connection(3)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:37:02.692 [RMI TCP Connection(3)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:37:02.693 [RMI TCP Connection(5)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:37:02.695 [RMI TCP Connection(3)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-12-02 10:37:02.949 [RMI TCP Connection(5)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@7043d81
+2025-12-02 10:37:02.953 [RMI TCP Connection(5)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:37:51.205 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:37:51.386 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:37:51.390 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:37:51.395 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:37:56.503 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 39492 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:37:56.506 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:37:56.507 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:37:57.506 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:37:57.511 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:37:57.979 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:37:57.998 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:37:58.000 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:37:58.001 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:37:58.071 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:37:58.071 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1521 ms
+2025-12-02 10:37:58.357 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:37:58.808 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6105f8a3
+2025-12-02 10:37:59.133 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:37:59.189 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:37:59.211 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:37:59.227 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.487 seconds (process running for 4.31)
+2025-12-02 10:37:59.832 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:37:59.906 [RMI TCP Connection(5)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:37:59.906 [RMI TCP Connection(5)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:37:59.919 [RMI TCP Connection(5)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 13 ms
+2025-12-02 10:38:00.190 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@5838a7b5
+2025-12-02 10:38:00.194 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:38:10.874 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:38:11.082 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:38:11.086 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:38:11.092 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:38:20.289 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 8828 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:38:20.291 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:38:20.292 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:38:21.220 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:38:21.224 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:38:21.629 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:38:21.640 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:38:21.642 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:38:21.642 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:38:21.699 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:38:21.700 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1367 ms
+2025-12-02 10:38:21.995 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:38:22.428 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@2237bada
+2025-12-02 10:38:22.741 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:38:22.798 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:38:22.817 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:38:22.833 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.238 seconds (process running for 4.056)
+2025-12-02 10:38:23.259 [RMI TCP Connection(2)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:38:23.260 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:38:23.263 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-12-02 10:38:23.284 [RMI TCP Connection(4)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:38:23.656 [RMI TCP Connection(4)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@27ede77f
+2025-12-02 10:38:23.660 [RMI TCP Connection(4)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:38:40.166 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:38:40.351 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:38:40.356 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:38:40.361 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:38:55.355 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 32868 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:38:55.357 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:38:55.358 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:38:56.376 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:38:56.380 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:38:56.794 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:38:56.807 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:38:56.809 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:38:56.809 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:38:56.864 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:38:56.865 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1459 ms
+2025-12-02 10:38:57.140 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:38:57.532 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6105f8a3
+2025-12-02 10:38:57.836 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:38:57.887 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:38:57.905 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:38:57.920 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.327 seconds (process running for 4.159)
+2025-12-02 10:38:58.179 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:38:58.180 [RMI TCP Connection(2)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:38:58.181 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:38:58.183 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-12-02 10:38:58.463 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@2f57d2e0
+2025-12-02 10:38:58.469 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:39:09.390 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:39:09.623 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:39:09.628 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:39:09.633 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:39:14.902 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 15072 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:39:14.905 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:39:14.905 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:39:15.881 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:39:15.885 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:39:16.307 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:39:16.322 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:39:16.324 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:39:16.324 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:39:16.384 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:39:16.384 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1437 ms
+2025-12-02 10:39:16.660 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:39:17.050 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6105f8a3
+2025-12-02 10:39:17.384 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:39:17.436 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:39:17.454 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:39:17.469 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.328 seconds (process running for 4.186)
+2025-12-02 10:39:17.782 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:39:17.789 [RMI TCP Connection(1)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:39:17.790 [RMI TCP Connection(1)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:39:17.795 [RMI TCP Connection(1)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2025-12-02 10:39:18.100 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@130c5eac
+2025-12-02 10:39:18.103 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:40:52.366 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:40:52.596 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:40:52.600 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:40:52.605 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:40:57.011 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 39648 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:40:57.014 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:40:57.014 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:40:58.050 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:40:58.054 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:40:58.449 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:40:58.461 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:40:58.462 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:40:58.463 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:40:58.521 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:40:58.521 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1467 ms
+2025-12-02 10:40:58.798 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:40:59.188 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@2237bada
+2025-12-02 10:40:59.525 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:40:59.576 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:40:59.595 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:40:59.611 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.319 seconds (process running for 4.168)
+2025-12-02 10:40:59.856 [RMI TCP Connection(1)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:40:59.857 [RMI TCP Connection(1)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:40:59.859 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:40:59.861 [RMI TCP Connection(1)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-12-02 10:41:00.204 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@1f56564e
+2025-12-02 10:41:00.208 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:41:29.220 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:41:29.429 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:41:29.433 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:41:29.438 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:44:53.417 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 40116 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:44:53.419 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:44:53.420 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:44:54.422 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:44:54.429 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:44:54.823 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:44:54.835 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:44:54.837 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:44:54.837 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:44:54.901 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:44:54.902 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1438 ms
+2025-12-02 10:44:55.297 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:44:55.696 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6105f8a3
+2025-12-02 10:44:56.033 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:44:56.094 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:44:56.113 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:44:56.128 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.492 seconds (process running for 4.364)
+2025-12-02 10:44:56.747 [RMI TCP Connection(1)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:44:56.748 [RMI TCP Connection(1)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:44:56.752 [RMI TCP Connection(1)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-12-02 10:44:56.753 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:44:57.142 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@e5236b4
+2025-12-02 10:44:57.158 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:46:14.970 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:46:15.154 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:46:15.158 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:46:15.163 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:46:18.553 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 23656 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:46:18.556 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:46:18.557 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:46:19.717 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:46:19.723 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:46:20.125 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:46:20.137 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:46:20.139 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:46:20.139 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:46:20.193 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:46:20.193 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1586 ms
+2025-12-02 10:46:20.556 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:46:20.942 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6105f8a3
+2025-12-02 10:46:21.226 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:46:21.277 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:46:21.300 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:46:21.318 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.502 seconds (process running for 4.336)
+2025-12-02 10:46:21.925 [RMI TCP Connection(3)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:46:21.926 [RMI TCP Connection(3)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:46:21.927 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:46:21.930 [RMI TCP Connection(3)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-12-02 10:46:22.254 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e7c6a71
+2025-12-02 10:46:22.257 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:46:42.435 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:46:42.632 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:46:42.636 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:46:42.641 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:52:42.225 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 5200 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:52:42.228 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:52:42.229 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:52:43.252 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:52:43.256 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:52:43.650 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:52:43.661 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:52:43.663 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:52:43.664 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:52:43.720 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:52:43.721 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1441 ms
+2025-12-02 10:52:44.017 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:52:44.421 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6105f8a3
+2025-12-02 10:52:44.737 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:52:44.789 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:52:44.811 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:52:44.828 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.686 seconds (process running for 4.638)
+2025-12-02 10:52:45.393 [http-nio-9100-exec-1] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:52:45.393 [http-nio-9100-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:52:45.394 [http-nio-9100-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-02 10:52:45.829 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:52:46.211 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@66e65c1b
+2025-12-02 10:52:46.218 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:53:28.784 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:53:28.963 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:53:28.967 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:53:28.971 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:54:11.640 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 23256 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:54:11.642 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:54:11.644 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:54:12.839 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:54:12.845 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:54:13.459 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:54:13.474 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:54:13.477 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:54:13.477 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:54:13.556 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:54:13.557 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1867 ms
+2025-12-02 10:54:13.892 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:54:14.325 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6105f8a3
+2025-12-02 10:54:14.680 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:54:14.788 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:54:14.821 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:54:14.840 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 4.131 seconds (process running for 4.998)
+2025-12-02 10:54:15.231 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:54:15.250 [RMI TCP Connection(4)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:54:15.250 [RMI TCP Connection(4)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:54:15.253 [RMI TCP Connection(4)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-12-02 10:54:15.502 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@12b38fcf
+2025-12-02 10:54:15.506 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:54:19.552 [http-nio-9100-exec-1] ERROR com.guxing.exception.GlobalExceptionHandler - 系统异常: No static resource account/getaccount.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource account/getaccount.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2025-12-02 10:55:10.964 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:55:11.177 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:55:11.183 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:55:11.190 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:55:16.713 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 12772 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:55:16.716 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:55:16.718 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:55:17.756 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:55:17.760 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:55:18.166 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:55:18.177 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:55:18.180 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:55:18.180 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:55:18.234 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:55:18.235 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1464 ms
+2025-12-02 10:55:18.589 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:55:19.049 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6105f8a3
+2025-12-02 10:55:19.378 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:55:19.428 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:55:19.447 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:55:19.462 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.637 seconds (process running for 4.556)
+2025-12-02 10:55:19.933 [RMI TCP Connection(2)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:55:19.934 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:55:19.934 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:55:19.937 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-12-02 10:55:20.339 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@d1aff54
+2025-12-02 10:55:20.344 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:55:26.852 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:55:27.086 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:55:27.092 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:55:27.099 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:55:32.950 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 8716 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:55:32.953 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:55:32.953 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:55:33.886 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:55:33.890 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:55:34.282 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:55:34.294 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:55:34.296 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:55:34.296 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:55:34.353 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:55:34.353 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1357 ms
+2025-12-02 10:55:34.631 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:55:35.011 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@2237bada
+2025-12-02 10:55:35.329 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:55:35.391 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:55:35.417 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:55:35.437 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.219 seconds (process running for 4.035)
+2025-12-02 10:55:35.868 [RMI TCP Connection(2)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:55:35.869 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:55:35.870 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:55:35.873 [RMI TCP Connection(2)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-12-02 10:55:36.271 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@532e4eba
+2025-12-02 10:55:36.276 [RMI TCP Connection(3)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 10:56:41.886 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 10:56:42.077 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 10:56:42.081 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 10:56:42.087 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.
+2025-12-02 10:59:52.193 [main] INFO  com.guxing.JavaFrameApplication - Starting JavaFrameApplication using Java 17.0.17 with PID 37948 (E:\Mine\JavaFrame\JavaFrame\target\classes started by Administrator in E:\Mine\JavaFrame\JavaFrame)
+2025-12-02 10:59:52.195 [main] DEBUG com.guxing.JavaFrameApplication - Running with Spring Boot v3.5.8, Spring v6.2.14
+2025-12-02 10:59:52.196 [main] INFO  com.guxing.JavaFrameApplication - The following 1 profile is active: "local"
+2025-12-02 10:59:53.224 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+2025-12-02 10:59:53.228 [main] WARN  org.mybatis.spring.mapper.ClassPathMapperScanner - No MyBatis mapper was found in '[com.guxing]' package. Please check your configuration.
+2025-12-02 10:59:53.655 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 9100 (http)
+2025-12-02 10:59:53.666 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:59:53.667 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-02 10:59:53.668 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 10:59:53.726 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-12-02 10:59:53.726 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1485 ms
+2025-12-02 10:59:54.020 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-02 10:59:54.419 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6105f8a3
+2025-12-02 10:59:54.766 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-12-02 10:59:54.820 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9100"]
+2025-12-02 10:59:54.837 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 9100 (http) with context path '/api'
+2025-12-02 10:59:54.852 [main] INFO  com.guxing.JavaFrameApplication - Started JavaFrameApplication in 3.432 seconds (process running for 4.254)
+2025-12-02 10:59:55.550 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Starting...
+2025-12-02 10:59:55.584 [RMI TCP Connection(3)-192.168.2.91] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 10:59:55.589 [RMI TCP Connection(3)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-02 10:59:55.597 [RMI TCP Connection(3)-192.168.2.91] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 8 ms
+2025-12-02 10:59:56.000 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.pool.HikariPool - HikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@7c06feb7
+2025-12-02 10:59:56.004 [RMI TCP Connection(1)-192.168.2.91] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Start completed.
+2025-12-02 11:01:35.195 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 11:01:35.378 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-12-02 11:01:35.382 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown initiated...
+2025-12-02 11:01:35.387 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariCP - Shutdown completed.

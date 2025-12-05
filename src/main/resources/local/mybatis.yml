@@ -1,0 +1,6 @@
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl # 开启SQL日志
+
+  mapper-locations:
+    - classpath*:com/guxing/**/*.xml
